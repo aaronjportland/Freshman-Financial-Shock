@@ -42,4 +42,4 @@ The difference-in-differences design with continuous state-level recession expos
 
 ## Author
 
-Joseph [Last Name]
+Aaron Joseph
