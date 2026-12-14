@@ -15,7 +15,7 @@ results/
 
 ## Overview
 
-This project uses the HERI Freshman Survey merged with state-level unemployment data to estimate the causal impact of the 2008 Great Recession on:
+This project uses the Higher Education Research Institute (HERI) Freshman Survey merged with state-level unemployment data to estimate the causal impact of the 2008 Great Recession on:
 1. **Financial Anxiety**: Whether students report major concern about affording college
 2. **Work Expectations**: Whether students plan to work to help pay for college
 
